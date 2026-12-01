@@ -1,1 +1,1 @@
-print("yokoso watashino soul socity")
+print("git test")
