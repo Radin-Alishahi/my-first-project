@@ -1,0 +1,1 @@
+print("yokoso watashino soul socity")
